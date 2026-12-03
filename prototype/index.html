@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#0f1d2a">
+  <title>纵横四海 · 竖版原型</title>
+  <link rel="stylesheet" href="style.css?v=20261201a">
+</head>
+<body>
+  <div id="phone">
+    <div id="stage">
+      <section id="screen-map" class="screen"></section>
+      <section id="screen-explore" class="screen">
+        <canvas id="world-canvas" width="1080" height="1920"></canvas>
+        <canvas id="world3d" width="1080" height="1920"></canvas>
+        <div id="explore-hud"></div>
+        <canvas id="mini3d" class="minimap3d" width="280" height="280"></canvas>
+      </section>
+      <section id="screen-port" class="screen"></section>
+      <section id="screen-battle" class="screen"></section>
+      <section id="screen-dungeon" class="screen"></section>
+      <div id="sailing"></div>
+      <div id="overlay"></div>
+      <div id="toast"></div>
+    </div>
+  </div>
+  <script src="vendor/three.full.min.js"></script>
+  <script src="vendor/Sky.js"></script>
+  <script src="game.js?v=20261202a"></script>
+  <script src="explore3d.js?v=20261202a"></script>
+</body>
+</html>
